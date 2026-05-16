@@ -1,0 +1,12 @@
+{
+  "name": "ngo-field-data-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm install --prefix frontend && npm run build --prefix frontend && npm install --prefix backend && npm start --prefix backend"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.96.0",
+    "dotenv": "^17.4.2"
+  }
+}
